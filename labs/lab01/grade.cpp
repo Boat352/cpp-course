@@ -31,6 +31,7 @@ int main() {
             grade="F";
         }
         cout<<"score= "<<score<<endl;
+        cout<<"grade= "<<grade<<endl;
         cout<<"Enter score end with 0: ";
         cin>>score;
     }
