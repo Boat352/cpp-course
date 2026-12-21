@@ -3,7 +3,8 @@
 using namespace std;
 const size_t SIZE {4};
 int main() {
-    int list[SIZE] {1,2,3,4};
+    int list[SIZE];
+    //int list[SIZE] {1,2,3,4};
     //int list[] {1,2,3,4};
     //int list[SIZE]{0};
     //not the same as print(list) in python
