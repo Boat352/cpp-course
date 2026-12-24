@@ -1,17 +1,25 @@
 #include <iostream>
 using namespace std;
 /*
-    Name: 
+    Name: Supachok Suthamlert
     Lab No: 2 
     Question No: 5
     file: pyramid-of-stars.cpp
-    Date: 
+    Date: 24/12/69
 */
 int main() {
-    // Number of rows in the pyramid 
-    // task 1 Get the number of rows from the user
-    int rows {};
-    // task 2 Print the pyramid of stars based on the number of rows
+    int row;
+    cout<<"Enter rows amount"<<endl;
+    cin>>row;
+    for(int floor=0;floor<=row;floor++){
+        for(int space=0; space<(row-floor);space++){
+            cout<<" ";
+        }
+        for(int star=0; star<(2*floor)-1;star++){
+            cout<<"*";
+        }
+        cout<<"\n";
+    }
 
     /* algorithms:
         1. Loop through each row from 1 to the number of rows.
