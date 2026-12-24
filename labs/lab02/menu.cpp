@@ -12,7 +12,8 @@ int main() {
     const float PI{3.14159};
     int select;
     double radius, length, width, base, height, area;
-    while (true){
+    bool repeat{true};
+    do{
         cout<<"1.Circle\n2.Rectangle\n3.Triangle\n0.Exit\n";
         cin>>select;
 
@@ -41,6 +42,7 @@ int main() {
                 break;
             case 0:
                 cout<<"Exiting the program."<<endl;
+                repeat=false;
                 break;
             default:
                 cout<<"Invalid choice. Please try again."<<endl;
@@ -48,5 +50,6 @@ int main() {
 
         }
     }
+    while(repeat);
     return 0;
 }
